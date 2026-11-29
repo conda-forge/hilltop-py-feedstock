@@ -1,14 +1,14 @@
 {% set name = "hilltop-py" %}
 {% set package_name = "hilltop_py" %}
-{% set version = "2.3.1" %}
+{% set version = "2.4.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ package_name }}-{{ version }}.tar.gz
-  sha256: 018d5e7d239d18303934a958b6fe8ca9865fb2b8e0447a1e3e7908e2e29b4900
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ package_name }}-{{ version }}.tar.gz
+  sha256: 02e35efce954f5b02399da9733ee88d129c93409c4787658ffaec04ff3769e5a
 
 build:
   noarch: python
