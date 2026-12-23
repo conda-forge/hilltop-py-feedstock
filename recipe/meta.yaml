@@ -17,13 +17,13 @@ build:
 
 requirements:
   host:
-    - python >=3.8
+    - python >={{ python_min }}
     - pip
     - hatchling
   run:
-    - python >=3.8
+    - python >={{ python_min }}
     - pandas
-    - pydantic <2
+    - pydantic >=2
     - orjson
     - requests
 
@@ -33,6 +33,7 @@ test:
   commands:
     - pip check
   requires:
+    - python >={{ python_min }}
     - pip
 
 about:
